@@ -1,0 +1,47 @@
+{
+  "languages": {
+    "en": "ఆంగ్లం",
+    "es": "స్పానిష్",
+    "fr": "ఫ్రెంచ్",
+    "te": "తెలుగు",
+    "hi": "హిందీ"
+  },
+  "common": {
+    "select": "ఎంచుకోండి",
+    "save": "సేవ్ చేయండి",
+    "cancel": "రద్దు చేయండి",
+    "close": "మూసివేయి",
+    "loading": "లోడ్ అవుతోంది..."
+  },
+  "settings": {},
+  "accessibility": {
+    "title": "సులభతర ఉపయోగం",
+    "description": "మీ అనుభవాన్ని మెరుగుపరచడానికి సెట్టింగ్లను స్వీకరించండి",
+    "language": "భాష",
+    "languageDescription": "అనువర్తన భాషను మార్చండి",
+    "fontSize": "అక్షర పరిమాణం",
+    "colorMode": "రంగు రీతి",
+    "fontSizeDescription": "మీకు నచ్చినట్లు టెక్స్ట్ పరిమాణాన్ని సర్దుబాటు చేయండి",
+    "colorModeDescription": "మీకు బాగా అనుకూలమైన రంగు పథకాన్ని ఎంచుకోండి",
+    "lightMode": "తెలుపు రంగు",
+    "darkMode": "నలుపు రంగు",
+    "highContrastMode": "అధిక వ్యత్యాసం",
+    "voiceAssistant": "వాయిస్ అసిస్టెంట్",
+    "voiceAssistantDescription": "వాయిస్ కమాండ్లతో నావిగేట్ చేయండి",
+    "enable": "ఆన్ చేయి",
+    "disable": "ఆఫ్ చేయి"
+  },
+  "navigation": {
+    "home": "హోమ్",
+    "medications": "మందులు",
+    "healthJournal": "ఆరోగ్య జర్నల్",
+    "appointments": "అపాయింట్‌మెంట్లు",
+    "nutrition": "పోషకాహారం",
+    "wellness": "వెల్నెస్",
+    "mentalWellness": "మానసిక ఆరోగ్యం",
+    "familyNetwork": "కుటుంబం",
+    "community": "కమ్యూనిటీ",
+    "settings": "సెట్టింగులు",
+    "help": "సహాయం"
+  }
+}

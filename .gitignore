@@ -1,0 +1,32 @@
+# Node / React / Vite
+node_modules/
+dist/
+build/
+.tmp/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Environment variables
+.env
+.env.*
+.supabase/.env
+supabase/functions/.env
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Supabase local dev artifacts
+supabase/.branches
+supabase/.temp
+supabase/.tokens
+
+# Misc
+coverage/
+*.local

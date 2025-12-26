@@ -1,0 +1,40 @@
+{
+  "app": {
+    "title": "HealthWeb",
+    "description": "Votre compagnon de santé personnel"
+  },
+  "settings": {
+    "title": "Paramètres"
+  },
+  "accessibility": {
+    "title": "Accessibilité",
+    "description": "Ajustez les paramètres pour une meilleure lisibilité et interaction.",
+    "fontSize": "Taille de police",
+    "fontSizeDescription": "Ajustez la taille du texte selon vos préférences",
+    "colorMode": "Mode de couleur",
+    "colorModeDescription": "Choisissez un schéma de couleurs qui vous convient le mieux",
+    "language": "Langue",
+    "languageDescription": "Sélectionnez votre langue préférée",
+    "lightMode": "Clair",
+    "darkMode": "Sombre",
+    "highContrastMode": "Contraste élevé",
+    "voiceAssistant": "Assistant vocal",
+    "voiceAssistantDescription": "Activer les commandes vocales et les retours audio",
+    "enable": "Activer",
+    "disable": "Désactiver"
+  },
+  "common": {
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "back": "Retour",
+    "next": "Suivant",
+    "select": "Sélectionner..."
+  },
+  "languages": {
+    "en": "Anglais",
+    "es": "Español",
+    "fr": "Français",
+    "te": "తెలుగు",
+    "hi": "हिंदी"
+  }
+}
